@@ -1,0 +1,90 @@
+/* A small, cosy, lightly Christmassy home page. Swap this file to retheme. */
+:root {
+  --sky: #16324a;      /* night behind the page */
+  --paper: #fffaf0;    /* the page itself */
+  --ink: #2b2118;
+  --muted: #7a6a5a;
+  --red: #c0392b;
+  --green: #2e7d4f;
+  --gold: #d9a521;
+  --rule: #e8dcc6;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 2.5rem 1rem 4rem;
+  color: var(--ink);
+  font-family: Georgia, "Iowan Old Style", serif;
+  line-height: 1.65;
+  background-color: var(--sky);
+  /* snowflakes: drifting layers of dots */
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 140px 80px, #fff 50%, transparent 51%),
+    radial-gradient(3px 3px at 80px 160px, #ffffffcc 50%, transparent 51%),
+    radial-gradient(2px 2px at 200px 220px, #ffffffaa 50%, transparent 51%),
+    radial-gradient(3px 3px at 260px 40px, #fff 50%, transparent 51%);
+  background-size: 300px 260px;
+  animation: snow 18s linear infinite;
+}
+@keyframes snow { to { background-position: 60px 260px, -40px 260px, 30px 260px, -20px 260px, 50px 260px; } }
+@media (prefers-reduced-motion: reduce) { body { animation: none; } }
+
+/* the page: a little window with candy-cane trim */
+#preamble, #content, #postamble { max-width: 38rem; margin: 0 auto; background: var(--paper); }
+#preamble { border: 3px solid var(--ink); border-bottom: none; border-radius: 10px 10px 0 0; }
+#content { border-left: 3px solid var(--ink); border-right: 3px solid var(--ink); padding: 1.5rem 2rem 1rem; }
+#postamble { border: 3px solid var(--ink); border-top: none; border-radius: 0 0 10px 10px; padding: 0.75rem 2rem 1rem; }
+
+header.site {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0.6rem 1rem;
+  border-bottom: 3px solid var(--ink);
+  border-radius: 7px 7px 0 0;
+  background: repeating-linear-gradient(135deg, var(--red) 0 12px, #fff 12px 24px);
+  font-family: "Courier New", monospace; font-weight: bold;
+}
+header.site a, header.site span {
+  background: var(--paper); color: var(--ink); text-decoration: none;
+  padding: 0.15rem 0.55rem; border: 2px solid var(--ink); border-radius: 6px;
+}
+header.site a:hover { background: var(--gold); }
+
+/* a string of lights under the header */
+.lights { height: 14px; margin: 0.3rem 1rem 0;
+  background: radial-gradient(circle at 7px 5px, var(--red) 4px, transparent 5px) 0 0 / 42px 14px repeat-x,
+              radial-gradient(circle at 21px 5px, var(--gold) 4px, transparent 5px) 0 0 / 42px 14px repeat-x,
+              radial-gradient(circle at 35px 5px, var(--green) 4px, transparent 5px) 0 0 / 42px 14px repeat-x; }
+
+h1.title { font-family: "Courier New", monospace; font-size: 1.9rem; line-height: 1.2; margin: 0.4rem 0 0.3rem; color: var(--green); }
+h1.title::after { content: " ✦"; color: var(--gold); }
+h2, h3 { color: var(--red); line-height: 1.3; margin-top: 2rem; font-family: "Courier New", monospace; }
+.subtitle, .date, #content li > code { color: var(--muted); font-family: "Courier New", monospace; font-size: 0.85rem; }
+
+a { color: var(--red); text-underline-offset: 0.15em; }
+a:hover { color: var(--green); }
+
+blockquote { margin: 1.5rem 0; padding: 0.5rem 1rem; border-left: 4px dashed var(--green); background: #f6efe1; }
+pre, code { font-family: "Courier New", monospace; font-size: 0.9em; background: #f3ead8; border-radius: 4px; }
+code { padding: 0.1em 0.3em; }
+pre { padding: 1rem; overflow-x: auto; border: 2px solid var(--rule); }
+img { max-width: 100%; height: auto; border: 3px solid var(--ink); border-radius: 6px; }
+hr { border: none; text-align: center; }
+hr::after { content: "❄ ❄ ❄"; color: var(--muted); }
+
+/* home page post list */
+#content ul { padding-left: 0; list-style: none; }
+#content ul ul { padding-left: 1.2rem; }
+#content li { margin: 0.35rem 0; }
+#content li::before { content: "🎄 "; }
+#content li > code { background: none; padding: 0; margin-right: 0.5rem; }
+#content ul ul li::before { content: "✧ "; color: var(--gold); }
+
+footer.site { color: var(--muted); font-family: "Courier New", monospace; font-size: 0.8rem; text-align: center; }
+#table-of-contents { display: none; }
+
+@media (max-width: 36rem) { #content { padding: 1rem 1.1rem; } }
