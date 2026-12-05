@@ -2,3 +2,5 @@
 #+date: <2026-12-05 Sat>
 
 I always liked emacs. But it was a pain to configure. But now, I don't have to worry about it cuz I have claude now. I just focus on writing stuff, and it'll take care of the rest, publishing stuff, keeping my blog festive, all that. Hopefully this'll make me write more.
+
+

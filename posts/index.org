@@ -1,3 +1,11 @@
-#+TITLE: Posts
+#+TITLE: Hello
 
-- ~5 Dec 2026~ [[file:automating-my-life-with-emacs.org][Automating my life with emacs]]
+* Why?
+Maybe this is the definite place for posting stuff that I've been trying to tinker all these years. I've tried posting stuff on Substack (the one that works for now), I've created a neocities page, but that was way too hard to manage, and now this. Hopefully, this will stick.
+
+Also, I'll need a way to get my creative output while I do my job hunting.
+
+Also also, this Vaibhavi can keep an eye on my thoughts this way.
+
+* All posts
+#+INCLUDE: "posts-list.org"
