@@ -53,6 +53,7 @@ header.site a, header.site span {
   padding: 0.15rem 0.55rem; border: 2px solid var(--ink); border-radius: 6px;
 }
 header.site a:hover { background: var(--gold); }
+header.site nav { display: flex; gap: 0.5rem; }
 
 /* a string of lights under the header */
 .lights { height: 14px; margin: 0.3rem 1rem 0;

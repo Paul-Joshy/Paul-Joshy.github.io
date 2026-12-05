@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Paul Joshy</title>
+  <link>https://paul-joshy.github.io/</link>
+  <description>Writing by Paul Joshy</description>
+  <atom:link href="https://paul-joshy.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+  <language>en</language>
+  <lastBuildDate>Sat, 05 Dec 2026 05:49:34 +0000</lastBuildDate>
+  <item>
+    <title>Automating my life with emacs</title>
+    <link>https://paul-joshy.github.io/automating-my-life-with-emacs.html</link>
+    <guid isPermaLink="true">https://paul-joshy.github.io/automating-my-life-with-emacs.html</guid>
+    <pubDate>Fri, 04 Dec 2026 18:30:00 +0000</pubDate>
+    <description><![CDATA[<p>
+I always liked emacs. But it was a pain to configure. But now, I don&rsquo;t have to worry about it cuz I have claude now. I just focus on writing stuff, and it&rsquo;ll take care of the rest, publishing stuff, keeping my blog festive, all that. Hopefully this&rsquo;ll make me write more.
+</p>
+]]></description>
+  </item>
+</channel>
+</rss>
